@@ -1,0 +1,6 @@
+{
+  "name": "ONE Expressway",
+  "description": "The official website for ONE Expressway, Islamabad's premier luxury retail and corporate business mall, featuring Imtiaz Mega Store, leading dining brands, and corporate workspaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
