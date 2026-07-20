@@ -1,6 +1,7 @@
 import { Star, Phone, ArrowUpRight } from "lucide-react";
 import { CONTACT_INFO } from "../data";
 import { motion } from "motion/react";
+import heroImage from "../assets/images/one_expressway_hero_1784562278654.jpg";
 
 export default function Hero() {
   const containerVariants = {
@@ -38,7 +39,7 @@ export default function Hero() {
           initial={{ scale: 1.08, opacity: 0 }}
           animate={{ scale: 1.02, opacity: 0.45 }}
           transition={{ duration: 1.8, ease: "easeOut" }}
-          src="/src/assets/images/one_expressway_hero_1784562278654.jpg"
+          src={heroImage}
           alt="ONE Expressway modern luxury business plaza dusk exterior view"
           className="w-full h-full object-cover object-center"
           referrerPolicy="no-referrer"

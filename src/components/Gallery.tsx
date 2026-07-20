@@ -1,6 +1,9 @@
 import { useState } from "react";
 import { Compass, ShoppingBag, Landmark, Utensils, Laptop, Eye } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
+import retailImg from "../assets/images/imtiaz_mega_store_1784562302509.jpg";
+import diningImg from "../assets/images/dining_court_1784562326516.jpg";
+import corporateImg from "../assets/images/corporate_lobby_1784562348223.jpg";
 
 export default function Gallery() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
@@ -13,7 +16,7 @@ export default function Gallery() {
       tag: "LEVEL B1 & G",
       description: "Sophisticated glass storefronts, sprawling floorplans, and modern retail pathways tailored for elite logistics.",
       icon: <ShoppingBag size={20} className="text-[#C5A880]" />,
-      imageUrl: "/src/assets/images/imtiaz_mega_store_1784562302509.jpg"
+      imageUrl: retailImg
     },
     {
       id: "dining",
@@ -22,7 +25,7 @@ export default function Gallery() {
       tag: "LEVEL 1",
       description: "Concentric seating circles, premium acoustics, and pristine hygienic food-prep hubs under global trademarks.",
       icon: <Utensils size={20} className="text-[#C5A880]" />,
-      imageUrl: "/src/assets/images/dining_court_1784562326516.jpg"
+      imageUrl: diningImg
     },
     {
       id: "corporate",
@@ -31,7 +34,7 @@ export default function Gallery() {
       tag: "LEVELS 2 - 4",
       description: "Vertical glass facades, dual grids backup, strict access control, and seamless fiber connectivity for technical titans.",
       icon: <Laptop size={20} className="text-[#C5A880]" />,
-      imageUrl: "/src/assets/images/corporate_lobby_1784562348223.jpg"
+      imageUrl: corporateImg
     }
   ];
 

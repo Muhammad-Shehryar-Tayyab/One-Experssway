@@ -1,6 +1,7 @@
 import { Building2, Shield, Radio, Layers } from "lucide-react";
 import { CORPORATE_TENANTS } from "../data";
 import { motion } from "motion/react";
+import corporateImg from "../assets/images/corporate_lobby_1784562348223.jpg";
 
 export default function Corporate() {
   // Sector metadata for each verified corporate tenant to enrich the layout beautifully
@@ -147,7 +148,7 @@ export default function Corporate() {
           </div>
           <div className="lg:col-span-7 relative h-64 lg:h-80 rounded-sm overflow-hidden border border-zinc-800/80">
             <img
-              src="/src/assets/images/corporate_lobby_1784562348223.jpg"
+              src={corporateImg}
               alt="Luxury modern corporate workspace and reception lobby"
               className="absolute inset-0 w-full h-full object-cover opacity-85 hover:scale-102 transition-transform duration-500"
               referrerPolicy="no-referrer"

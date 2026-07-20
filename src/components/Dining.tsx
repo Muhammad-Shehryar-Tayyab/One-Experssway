@@ -1,6 +1,7 @@
 import { Utensils } from "lucide-react";
 import { DINING_BRANDS } from "../data";
 import { motion } from "motion/react";
+import diningImg from "../assets/images/dining_court_1784562326516.jpg";
 
 export default function Dining() {
   // Let's create custom, premium monograms / graphic treatments for each brand
@@ -159,7 +160,7 @@ export default function Dining() {
         >
           <div className="w-full md:w-1/3 aspect-video md:aspect-[4/3] relative self-stretch overflow-hidden">
             <img
-              src="/src/assets/images/dining_court_1784562326516.jpg"
+              src={diningImg}
               alt="Pristine upscale dining court seating"
               className="absolute inset-0 w-full h-full object-cover"
               referrerPolicy="no-referrer"

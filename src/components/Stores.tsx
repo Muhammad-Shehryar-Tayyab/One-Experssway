@@ -1,6 +1,7 @@
 import { Check, ShoppingBag, ArrowRight } from "lucide-react";
 import { ANCHOR_TENANT } from "../data";
 import { motion } from "motion/react";
+import storesImg from "../assets/images/imtiaz_mega_store_1784562302509.jpg";
 
 export default function Stores() {
   const fadeInUp = {
@@ -74,7 +75,7 @@ export default function Stores() {
               className="relative aspect-video lg:aspect-square bg-zinc-950 rounded-sm border border-zinc-850 overflow-hidden group hover:border-[#C5A880]/40 transition-all duration-500 shadow-lg"
             >
               <img
-                src="/src/assets/images/imtiaz_mega_store_1784562302509.jpg"
+                src={storesImg}
                 alt="Imtiaz Mega Store pristine premium luxury interior"
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-60"
                 referrerPolicy="no-referrer"
